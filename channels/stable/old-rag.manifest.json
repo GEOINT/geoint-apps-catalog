@@ -1,0 +1,51 @@
+{
+  "appId": "old-rag",
+  "name": "OldRAG - Sovereign Local Outlook & Filesystem Hybrid RAG",
+  "version": "0.1.0",
+  "services": [
+    {
+      "masId": "old-rag-service",
+      "mode": "LocalOnly",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "OldRAG Hybrid RAG Service",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "scriptPath": "src/old_rag/cli.py",
+        "arguments": "-m old_rag.cli",
+        "managedVenv": "old-rag"
+      }
+    }
+  ],
+  "$schema": "https://auragrid.io/schemas/app.manifest.schema.json",
+  "description": "Zero-admin sovereign local Outlook and filesystem hybrid RAG engine",
+  "guiEntryPoints": [
+    {
+      "name": "old-rag",
+      "context": "Python",
+      "entryCommand": "python -m old_rag.cli",
+      "description": "Launch OldRAG CLI / UI"
+    }
+  ],
+  "distribution": {
+    "channels": [
+      "stable"
+    ],
+    "createDesktopShortcut": true,
+    "createLaunchers": true,
+    "entrypointCommand": "python -m old_rag.cli",
+    "tags": [
+      "rag",
+      "outlook",
+      "lancedb",
+      "mcp",
+      "sovereign"
+    ],
+    "managedVenvName": "old-rag",
+    "compatibleMvenvs": [
+      "old-rag"
+    ],
+    "mvenvVersion": "1.0.0"
+  }
+}

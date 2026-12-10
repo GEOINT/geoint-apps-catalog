@@ -85,7 +85,7 @@
 <body>
   <header>
     <h1>AuraSprout Application Catalog</h1>
-    <p class="sub">Unified zero-privilege AuraCore application catalog | Updated: 2026-12-10 19:55:38 UTC | Apps: 0</p>
+    <p class="sub">Unified zero-privilege AuraCore application catalog | Updated: 2026-12-10 20:22:01 UTC | Apps: 9</p>
   </header>
   <div class="controls">
     <input id="search-input" type="search" placeholder="Filter applications...">
@@ -97,9 +97,358 @@
       <option value="nightly">nightly</option>
     </select>
     <div class="tags-bar"><button class="tag-btn active" type="button" data-tag="all">All</button>
-</div>
+<button class="tag-btn" type="button" data-tag="analytics">analytics</button>
+<button class="tag-btn" type="button" data-tag="architecture-graph">architecture-graph</button>
+<button class="tag-btn" type="button" data-tag="auracode">auracode</button>
+<button class="tag-btn" type="button" data-tag="aurarouter">aurarouter</button>
+<button class="tag-btn" type="button" data-tag="auraseed">auraseed</button>
+<button class="tag-btn" type="button" data-tag="aurasprout">aurasprout</button>
+<button class="tag-btn" type="button" data-tag="benchmarks">benchmarks</button>
+<button class="tag-btn" type="button" data-tag="benchwarmer">benchwarmer</button>
+<button class="tag-btn" type="button" data-tag="black">black</button>
+<button class="tag-btn" type="button" data-tag="canvas">canvas</button>
+<button class="tag-btn" type="button" data-tag="catalog">catalog</button>
+<button class="tag-btn" type="button" data-tag="causal-graph">causal-graph</button>
+<button class="tag-btn" type="button" data-tag="cell">cell</button>
+<button class="tag-btn" type="button" data-tag="control-plane">control-plane</button>
+<button class="tag-btn" type="button" data-tag="dag">dag</button>
+<button class="tag-btn" type="button" data-tag="decision-support">decision-support</button>
+<button class="tag-btn" type="button" data-tag="desktop">desktop</button>
+<button class="tag-btn" type="button" data-tag="deterministic">deterministic</button>
+<button class="tag-btn" type="button" data-tag="evaluation">evaluation</button>
+<button class="tag-btn" type="button" data-tag="geoint">geoint</button>
+<button class="tag-btn" type="button" data-tag="grdk">grdk</button>
+<button class="tag-btn" type="button" data-tag="grdl">grdl</button>
+<button class="tag-btn" type="button" data-tag="grdl-te">grdl-te</button>
+<button class="tag-btn" type="button" data-tag="inference">inference</button>
+<button class="tag-btn" type="button" data-tag="installer">installer</button>
+<button class="tag-btn" type="button" data-tag="lancedb">lancedb</button>
+<button class="tag-btn" type="button" data-tag="llm">llm</button>
+<button class="tag-btn" type="button" data-tag="mcp">mcp</button>
+<button class="tag-btn" type="button" data-tag="mvenv">mvenv</button>
+<button class="tag-btn" type="button" data-tag="napari">napari</button>
+<button class="tag-btn" type="button" data-tag="oracle">oracle</button>
+<button class="tag-btn" type="button" data-tag="orange3">orange3</button>
+<button class="tag-btn" type="button" data-tag="outlook">outlook</button>
+<button class="tag-btn" type="button" data-tag="portfolio">portfolio</button>
+<button class="tag-btn" type="button" data-tag="preflight">preflight</button>
+<button class="tag-btn" type="button" data-tag="rag">rag</button>
+<button class="tag-btn" type="button" data-tag="routing">routing</button>
+<button class="tag-btn" type="button" data-tag="runtime">runtime</button>
+<button class="tag-btn" type="button" data-tag="sbom">sbom</button>
+<button class="tag-btn" type="button" data-tag="sovereign">sovereign</button>
+<button class="tag-btn" type="button" data-tag="workbench">workbench</button></div>
   </div>
-  <div id="app-grid" class="grid"><p class='empty'>No applications published yet.</p></div>
+  <div id="app-grid" class="grid">
+        <div class="app-card" data-app-id="auracode" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">A</div>
+              <div class="header-text">
+                <div class="app-title" title="AuraCode - Unified DevSecOps &amp; BLACK Deterministic Engineering Plane">AuraCode - Unified DevSecOps &amp; BLACK Deterministic Engineering Plane</div>
+                <div class="app-meta">
+                  <span class="app-slug">auracode</span>
+                  <span class="version-badge">v1.1.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Terminal-native, vendor-agnostic AI coding assistant powered by Federated Mixture-of-Experts</p>
+            <div class="tags-list"><span class="pill">auracode</span> <span class="pill">black</span> <span class="pill">deterministic</span> <span class="pill">dag</span> <span class="pill">architecture-graph</span> <span class="pill">preflight</span> <span class="pill">sbom</span> <span class="pill">workbench</span> <span class="pill">control-plane</span></div>
+            <div class="ext-links"><a href="https://github.com/AuraCoreDynamics/auracode" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/AuraCoreDynamics/auracode.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="1.1.0">v1.1.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: 5ba881e3abf8548f27d852ae82351487cbd0d783">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">5ba881e3abf8548f...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;5ba881e3abf8548f27d852ae82351487cbd0d783&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;auracode&quot;, &quot;1.1.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\auracode" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="aurarouter" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">A</div>
+              <div class="header-text">
+                <div class="app-title" title="AuraRouter - Multi-Model MCP Routing Fabric">AuraRouter - Multi-Model MCP Routing Fabric</div>
+                <div class="app-meta">
+                  <span class="app-slug">aurarouter</span>
+                  <span class="version-badge">v0.6.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Multi-model MCP routing fabric for local and cloud LLMs with PySide6 desktop GUI and AuraGrid MAS host</p>
+            <div class="tags-list"><span class="pill">aurarouter</span> <span class="pill">mcp</span> <span class="pill">routing</span> <span class="pill">llm</span> <span class="pill">inference</span></div>
+            <div class="ext-links"><a href="https://auracoredynamics.com/aurarouter/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/AuraCoreDynamics/aurarouter.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.6.0">v0.6.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: bbc2cd41499d4ef32036960e55c38983270a9d64">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">bbc2cd41499d4ef3...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;bbc2cd41499d4ef32036960e55c38983270a9d64&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;aurarouter&quot;, &quot;0.6.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\aurarouter" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="auraseed" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">A</div>
+              <div class="header-text">
+                <div class="app-title" title="AuraSeed - Sovereign Runtime &amp; MVenv Manager">AuraSeed - Sovereign Runtime &amp; MVenv Manager</div>
+                <div class="app-meta">
+                  <span class="app-slug">auraseed</span>
+                  <span class="version-badge">v1.2.1</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Zero-privilege Python runtime discovery, capability probing, sovereign virtual environment (mvenv) engine, and Start Menu / launcher lifecycle manager.</p>
+            <div class="tags-list"><span class="pill">auraseed</span> <span class="pill">mvenv</span> <span class="pill">runtime</span> <span class="pill">sovereign</span></div>
+            <div class="ext-links"><a href="https://auracoredynamics.com/auraseed/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/AuraCoreDynamics/auraseed.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="1.2.1">v1.2.1 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: fc130f2cbd4e069a6bac3f870349526721c26b84">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">fc130f2cbd4e069a...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;fc130f2cbd4e069a6bac3f870349526721c26b84&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;auraseed&quot;, &quot;1.2.1&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\auraseed" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="aurasprout" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">A</div>
+              <div class="header-text">
+                <div class="app-title" title="AuraSprout - Off-Grid Local App Hub &amp; Packager">AuraSprout - Off-Grid Local App Hub &amp; Packager</div>
+                <div class="app-meta">
+                  <span class="app-slug">aurasprout</span>
+                  <span class="version-badge">v0.3.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Zero-privilege .apkg packager, catalog/source distributor, user-space installer, and off-grid single-machine auragrid-api process &amp; MAS runner.</p>
+            <div class="tags-list"><span class="pill">aurasprout</span> <span class="pill">catalog</span> <span class="pill">installer</span> <span class="pill">cell</span> <span class="pill">desktop</span></div>
+            <div class="ext-links"><a href="https://auracoredynamics.com/aurasprout/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/AuraCoreDynamics/aurasprout.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.3.0">v0.3.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: 7e137d4e25ba74abf2509aaf1204d11ee2ccf685">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">7e137d4e25ba74ab...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;7e137d4e25ba74abf2509aaf1204d11ee2ccf685&quot;, this)">Copy</button>
+            </div>
+            <div style="margin: 0.4rem 0;">
+              <a href="./installers/aurasprout-0.3.0-installer.zip" class="btn-native-installer" download>
+                &#11015; Download Native Installer (.zip)
+              </a>
+            </div>
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;aurasprout&quot;, &quot;0.3.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\aurasprout" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="benchwarmer" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">B</div>
+              <div class="header-text">
+                <div class="app-title" title="BenchWarmer - Offline LLM Benchmark Oracle">BenchWarmer - Offline LLM Benchmark Oracle</div>
+                <div class="app-meta">
+                  <span class="app-slug">benchwarmer</span>
+                  <span class="version-badge">v0.1.2</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Offline Zero-Dependency LLM Benchmark Oracle &amp; Pareto Routing GUI</p>
+            <div class="tags-list"><span class="pill">benchwarmer</span> <span class="pill">benchmarks</span> <span class="pill">oracle</span> <span class="pill">llm</span> <span class="pill">routing</span></div>
+            <div class="ext-links"><a href="https://auracoredynamics.com" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/AuraCoreDynamics/BenchWarmer.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.1.2">v0.1.2 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: d6ff8814e422539551e75a2d80d125a68ef00b3d">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">d6ff8814e4225395...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;d6ff8814e422539551e75a2d80d125a68ef00b3d&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;benchwarmer&quot;, &quot;0.1.2&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\benchwarmer" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="bijou" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">B</div>
+              <div class="header-text">
+                <div class="app-title" title="Bijou - Strategic Capability &amp; Investment Orchestration Engine">Bijou - Strategic Capability &amp; Investment Orchestration Engine</div>
+                <div class="app-meta">
+                  <span class="app-slug">bijou</span>
+                  <span class="version-badge">v2.0.3</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Organizations, Interests DAG, Stateful Efforts &amp; Bill of Efforts Portfolio Engine with Integrated Python SDK and Offline Web UI</p>
+            <div class="tags-list"><span class="pill">portfolio</span> <span class="pill">causal-graph</span> <span class="pill">decision-support</span> <span class="pill">analytics</span></div>
+            <div class="ext-links"><a href="https://auracoredynamics.com/aurasprout/catalog/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Website">&#127760; Website</a> <a href="https://github.com/smsiebe/bijou.git" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="2.0.3">v2.0.3 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: 9798df5afdbf6bf6053bc5dd3ee6a435feb61928">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">9798df5afdbf6bf6...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;9798df5afdbf6bf6053bc5dd3ee6a435feb61928&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;bijou&quot;, &quot;2.0.3&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\bijou" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="grdk" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">G</div>
+              <div class="header-text">
+                <div class="app-title" title="GRDK - Geospatial &amp; Remote Sensing Development Kit">GRDK - Geospatial &amp; Remote Sensing Development Kit</div>
+                <div class="app-meta">
+                  <span class="app-slug">grdk</span>
+                  <span class="version-badge">v0.2.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Visual workflow canvas and viewer for GRDL geospatial and remote sensing pipelines</p>
+            <div class="tags-list"><span class="pill">geoint</span> <span class="pill">grdk</span> <span class="pill">grdl</span> <span class="pill">napari</span> <span class="pill">orange3</span> <span class="pill">canvas</span></div>
+            <div class="ext-links"><a href="c:\dev\grdk" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.2.0">v0.2.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: af1197de242df971e97bc9440396b18b0a893d65">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">af1197de242df971...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;af1197de242df971e97bc9440396b18b0a893d65&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;grdk&quot;, &quot;0.2.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\grdk" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="grdl-te" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">G</div>
+              <div class="header-text">
+                <div class="app-title" title="GRDL-TE - Test &amp; Evaluation Benchmark Suite">GRDL-TE - Test &amp; Evaluation Benchmark Suite</div>
+                <div class="app-meta">
+                  <span class="app-slug">grdl-te</span>
+                  <span class="version-badge">v0.5.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Test &amp; Evaluation benchmark and verification suite for GRDL components</p>
+            <div class="tags-list"><span class="pill">geoint</span> <span class="pill">grdl</span> <span class="pill">grdl-te</span> <span class="pill">benchmarks</span> <span class="pill">evaluation</span></div>
+            <div class="ext-links"><a href="c:\dev\grdl-te" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.5.0">v0.5.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: 108c9213fc191a7329cf07f0993e878524ae8654">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">108c9213fc191a73...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;108c9213fc191a7329cf07f0993e878524ae8654&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;grdl-te&quot;, &quot;0.5.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\grdl-te" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card" data-app-id="old-rag" data-channel="stable">
+          <div>
+            <div class="card-header">
+              <div class="app-avatar">O</div>
+              <div class="header-text">
+                <div class="app-title" title="OldRAG - Sovereign Local Outlook &amp; Filesystem Hybrid RAG">OldRAG - Sovereign Local Outlook &amp; Filesystem Hybrid RAG</div>
+                <div class="app-meta">
+                  <span class="app-slug">old-rag</span>
+                  <span class="version-badge">v0.1.0</span>
+                  <span class="channel-badge">stable</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Zero-admin sovereign local Outlook and filesystem hybrid RAG engine</p>
+            <div class="tags-list"><span class="pill">rag</span> <span class="pill">outlook</span> <span class="pill">lancedb</span> <span class="pill">mcp</span> <span class="pill">sovereign</span></div>
+            <div class="ext-links"><a href="c:\dev\old_rag" target="_blank" rel="noopener noreferrer" class="ext-link" title="Source / Git Repository">&#128187; Source</a></div>
+          </div>
+          <div class="card-actions">
+            <select class="ver-select" aria-label="Available versions"><option value="0.1.0">v0.1.0 (stable · git)</option></select>
+            <div class="checksum-bar" title="Git Commit: 80a9a28002276027d88f4b2ce8a2806eac5774dd">
+              <span>Git Commit:</span>
+              <span class="checksum-hash">80a9a28002276027...</span>
+              <button class="copy-btn" type="button" onclick="copyText(&quot;80a9a28002276027d88f4b2ce8a2806eac5774dd&quot;, this)">Copy</button>
+            </div>
+            
+            <div class="buttons-row">
+              <button class="btn-install" type="button" onclick="openInstallModalFromCard(this, &quot;old-rag&quot;, &quot;0.1.0&quot;)">
+                Install CLI Command
+              </button>
+              <a href="c:\dev\old_rag" target="_blank" rel="noopener noreferrer" class="btn-download">Git Repo</a>
+            </div>
+          </div>
+        </div></div>
   
   <div id="install-modal" class="modal">
     <div class="modal-box">
@@ -111,7 +460,7 @@
   </div>
   <script>
     const CATALOG_URL = "./catalog.json";
-    const MANIFEST = {"catalogName": "AuraSprout Application Catalog", "description": "Unified zero-privilege AuraCore application catalog", "version": "1.0.0", "baseUrl": null, "updatedAt": "2026-12-10T19:55:38.740419+00:00", "apps": {}};
+    const MANIFEST = {"catalogName": "AuraSprout Application Catalog", "description": "Unified zero-privilege AuraCore application catalog", "version": "1.0.0", "baseUrl": null, "updatedAt": "2026-12-10T20:22:01.887058+00:00", "apps": {"auracode": {"appId": "auracode", "name": "AuraCode - Unified DevSecOps & BLACK Deterministic Engineering Plane", "displayName": "AuraCode - Unified DevSecOps & BLACK Deterministic Engineering Plane", "latestVersion": "1.1.0", "channel": "stable", "isDefault": false, "versions": {"1.1.0": {"version": "1.1.0", "channel": "stable", "releaseDate": "2026-12-10T20:21:55.203850+00:00", "releaseId": "1.1.0", "sourceFingerprint": "git:5ba881e3abf8548f27d852ae82351487cbd0d783", "sourceType": "git", "gitUrl": "c:\\dev\\auracode", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "5ba881e3abf8548f27d852ae82351487cbd0d783", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\auracode", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "5ba881e3abf8548f27d852ae82351487cbd0d783", "materializedAt": "2026-12-10T20:21:55.203832+00:00"}, "manifestSha256": "b50353e42f81db29ef9c5da53a788155ff24659ff8032dcf4ff88fe25cd609c6", "manifestUri": "channels/stable/auracode.manifest.json", "entrypointCommand": "python -m black_framework.cli ui --port {port}", "defaultPort": 8765, "artifacts": ["src/black_framework/schemas/*.json", "src/black_framework/framework_registry.yaml", "src/black_framework/packs/*.md"]}}, "createdAt": "2026-12-10T20:21:45.572126+00:00", "updatedAt": "2026-12-10T20:21:55.203869+00:00", "description": "Terminal-native, vendor-agnostic AI coding assistant powered by Federated Mixture-of-Experts", "websiteUrl": "https://github.com/AuraCoreDynamics/auracode", "repositoryUrl": "https://github.com/AuraCoreDynamics/auracode.git", "tags": ["auracode", "black", "deterministic", "dag", "architecture-graph", "preflight", "sbom", "workbench", "control-plane"], "tracks": {"stable": "1.1.0", "branch:main": "1.1.0"}}, "aurarouter": {"appId": "aurarouter", "name": "AuraRouter - Multi-Model MCP Routing Fabric", "displayName": "AuraRouter - Multi-Model MCP Routing Fabric", "latestVersion": "0.6.0", "channel": "stable", "isDefault": false, "versions": {"0.6.0": {"version": "0.6.0", "channel": "stable", "releaseDate": "2026-12-10T20:21:56.415994+00:00", "releaseId": "0.6.0", "sourceFingerprint": "git:bbc2cd41499d4ef32036960e55c38983270a9d64", "sourceType": "git", "gitUrl": "c:\\dev\\aurarouter", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "bbc2cd41499d4ef32036960e55c38983270a9d64", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\aurarouter", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "bbc2cd41499d4ef32036960e55c38983270a9d64", "materializedAt": "2026-12-10T20:21:56.415981+00:00"}, "manifestSha256": "90ae17922ce689d05293a8e0c7f258ceb3c7ed58a89a3e4b482c018c5987ac20", "manifestUri": "channels/stable/aurarouter.manifest.json", "entrypointCommand": "-m aurarouter.gui.app"}}, "createdAt": "2026-12-10T20:21:56.416012+00:00", "updatedAt": "2026-12-10T20:21:56.416017+00:00", "description": "Multi-model MCP routing fabric for local and cloud LLMs with PySide6 desktop GUI and AuraGrid MAS host", "websiteUrl": "https://auracoredynamics.com/aurarouter/", "repositoryUrl": "https://github.com/AuraCoreDynamics/aurarouter.git", "tags": ["aurarouter", "mcp", "routing", "llm", "inference"], "tracks": {"stable": "0.6.0", "branch:main": "0.6.0"}}, "auraseed": {"appId": "auraseed", "name": "AuraSeed - Sovereign Runtime & MVenv Manager", "displayName": "AuraSeed - Sovereign Runtime & MVenv Manager", "latestVersion": "1.2.1", "channel": "stable", "isDefault": false, "versions": {"1.2.1": {"version": "1.2.1", "channel": "stable", "releaseDate": "2026-12-10T20:21:57.282192+00:00", "releaseId": "1.2.1", "sourceFingerprint": "git:fc130f2cbd4e069a6bac3f870349526721c26b84", "sourceType": "git", "gitUrl": "c:\\dev\\auraseed", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "fc130f2cbd4e069a6bac3f870349526721c26b84", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\auraseed", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "fc130f2cbd4e069a6bac3f870349526721c26b84", "materializedAt": "2026-12-10T20:21:57.282180+00:00"}, "manifestSha256": "c615d1ec6cf27d0e4a82cf067f26fac832ad52a137ace6deb98dfd8c5a46fe7d", "manifestUri": "channels/stable/auraseed.manifest.json", "entrypointCommand": "-m auraseed gui", "defaultPort": 7099, "artifacts": ["assets/*.ico", "assets/*.png"]}}, "createdAt": "2026-12-10T20:21:57.282206+00:00", "updatedAt": "2026-12-10T20:21:57.282212+00:00", "description": "Zero-privilege Python runtime discovery, capability probing, sovereign virtual environment (mvenv) engine, and Start Menu / launcher lifecycle manager.", "websiteUrl": "https://auracoredynamics.com/auraseed/", "repositoryUrl": "https://github.com/AuraCoreDynamics/auraseed.git", "tags": ["auraseed", "mvenv", "runtime", "sovereign"], "tracks": {"stable": "1.2.1", "branch:main": "1.2.1"}}, "aurasprout": {"appId": "aurasprout", "name": "AuraSprout - Off-Grid Local App Hub & Packager", "displayName": "AuraSprout - Off-Grid Local App Hub & Packager", "latestVersion": "0.3.0", "channel": "stable", "isDefault": false, "versions": {"0.3.0": {"version": "0.3.0", "channel": "stable", "releaseDate": "2026-12-10T20:21:58.163634+00:00", "releaseId": "0.3.0", "sourceFingerprint": "git:7e137d4e25ba74abf2509aaf1204d11ee2ccf685", "sourceType": "git", "gitUrl": "c:\\dev\\aurasprout", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "7e137d4e25ba74abf2509aaf1204d11ee2ccf685", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\aurasprout", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "7e137d4e25ba74abf2509aaf1204d11ee2ccf685", "materializedAt": "2026-12-10T20:21:58.163622+00:00"}, "manifestSha256": "a1ba78847dc0c12f880bb46d170dc6441bdfb1862eed52300cf00d904f1dcc16", "manifestUri": "channels/stable/aurasprout.manifest.json", "entrypointCommand": "-m aurasprout desktop", "defaultPort": 8770, "artifacts": ["assets/*.ico", "assets/*.png"]}}, "createdAt": "2026-12-10T20:21:58.163646+00:00", "updatedAt": "2026-12-10T20:21:58.163650+00:00", "description": "Zero-privilege .apkg packager, catalog/source distributor, user-space installer, and off-grid single-machine auragrid-api process & MAS runner.", "websiteUrl": "https://auracoredynamics.com/aurasprout/", "repositoryUrl": "https://github.com/AuraCoreDynamics/aurasprout.git", "tags": ["aurasprout", "catalog", "installer", "cell", "desktop"], "tracks": {"stable": "0.3.0", "branch:main": "0.3.0"}}, "benchwarmer": {"appId": "benchwarmer", "name": "BenchWarmer - Offline LLM Benchmark Oracle", "displayName": "BenchWarmer - Offline LLM Benchmark Oracle", "latestVersion": "0.1.2", "channel": "stable", "isDefault": false, "versions": {"0.1.2": {"version": "0.1.2", "channel": "stable", "releaseDate": "2026-12-10T20:21:59.058589+00:00", "releaseId": "0.1.2", "sourceFingerprint": "git:d6ff8814e422539551e75a2d80d125a68ef00b3d", "sourceType": "git", "gitUrl": "c:\\dev\\benchwarmer", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "d6ff8814e422539551e75a2d80d125a68ef00b3d", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\benchwarmer", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "d6ff8814e422539551e75a2d80d125a68ef00b3d", "materializedAt": "2026-12-10T20:21:59.058577+00:00"}, "manifestSha256": "d4143fa27fd4263e246c0cabdaf512627eb09d6ea32bba9929900d88872b46f5", "manifestUri": "channels/stable/benchwarmer.manifest.json", "entrypointCommand": "-m benchwarmer.cli gui"}}, "createdAt": "2026-12-10T20:21:59.058602+00:00", "updatedAt": "2026-12-10T20:21:59.058606+00:00", "description": "Offline Zero-Dependency LLM Benchmark Oracle & Pareto Routing GUI", "websiteUrl": "https://auracoredynamics.com", "repositoryUrl": "https://github.com/AuraCoreDynamics/BenchWarmer.git", "tags": ["benchwarmer", "benchmarks", "oracle", "llm", "routing"], "tracks": {"stable": "0.1.2", "branch:main": "0.1.2"}}, "bijou": {"appId": "bijou", "name": "Bijou - Strategic Capability & Investment Orchestration Engine", "displayName": "Bijou - Strategic Capability & Investment Orchestration Engine", "latestVersion": "2.0.3", "channel": "stable", "isDefault": false, "versions": {"2.0.3": {"version": "2.0.3", "channel": "stable", "releaseDate": "2026-12-10T20:21:59.993704+00:00", "releaseId": "2.0.3", "sourceFingerprint": "git:9798df5afdbf6bf6053bc5dd3ee6a435feb61928", "sourceType": "git", "gitUrl": "c:\\dev\\bijou", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "9798df5afdbf6bf6053bc5dd3ee6a435feb61928", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\bijou", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "9798df5afdbf6bf6053bc5dd3ee6a435feb61928", "materializedAt": "2026-12-10T20:21:59.993693+00:00"}, "manifestSha256": "ec9016c4cba5e73f0612e5a5a79fbf8d9c66d7e46dc15ac4e90bfd5519203784", "manifestUri": "channels/stable/bijou.manifest.json", "entrypointCommand": "bijou --mode desktop", "defaultPort": 8000, "artifacts": ["datasets/*.json", "datasets/*.yaml", "datasets/*.jsonl"]}}, "createdAt": "2026-12-10T20:21:59.993717+00:00", "updatedAt": "2026-12-10T20:21:59.993721+00:00", "description": "Organizations, Interests DAG, Stateful Efforts & Bill of Efforts Portfolio Engine with Integrated Python SDK and Offline Web UI", "websiteUrl": "https://auracoredynamics.com/aurasprout/catalog/", "repositoryUrl": "https://github.com/smsiebe/bijou.git", "tags": ["portfolio", "causal-graph", "decision-support", "analytics"], "tracks": {"stable": "2.0.3", "branch:main": "2.0.3"}}, "grdk": {"appId": "grdk", "name": "GRDK - Geospatial & Remote Sensing Development Kit", "displayName": "GRDK - Geospatial & Remote Sensing Development Kit", "latestVersion": "0.2.0", "channel": "stable", "isDefault": false, "versions": {"0.2.0": {"version": "0.2.0", "channel": "stable", "releaseDate": "2026-12-10T20:22:01.206292+00:00", "releaseId": "0.2.0", "sourceFingerprint": "git:af1197de242df971e97bc9440396b18b0a893d65", "sourceType": "git", "gitUrl": "c:\\dev\\grdk", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "af1197de242df971e97bc9440396b18b0a893d65", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\grdk", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "af1197de242df971e97bc9440396b18b0a893d65", "materializedAt": "2026-12-10T20:22:01.206281+00:00"}, "manifestSha256": "7540c62e7e00d375a820130eac36f8ca54155b6c5c98027e1e03bb69a34ec92c", "manifestUri": "channels/stable/grdk.manifest.json", "entrypointCommand": "python -m grdk._launcher"}}, "createdAt": "2026-12-10T20:22:01.206305+00:00", "updatedAt": "2026-12-10T20:22:01.206309+00:00", "description": "Visual workflow canvas and viewer for GRDL geospatial and remote sensing pipelines", "repositoryUrl": "c:\\dev\\grdk", "tags": ["geoint", "grdk", "grdl", "napari", "orange3", "canvas"], "tracks": {"stable": "0.2.0", "branch:main": "0.2.0"}}, "grdl-te": {"appId": "grdl-te", "name": "GRDL-TE - Test & Evaluation Benchmark Suite", "displayName": "GRDL-TE - Test & Evaluation Benchmark Suite", "latestVersion": "0.5.0", "channel": "stable", "isDefault": false, "versions": {"0.5.0": {"version": "0.5.0", "channel": "stable", "releaseDate": "2026-12-10T20:22:01.887048+00:00", "releaseId": "0.5.0", "sourceFingerprint": "git:108c9213fc191a7329cf07f0993e878524ae8654", "sourceType": "git", "gitUrl": "c:\\dev\\grdl-te", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "108c9213fc191a7329cf07f0993e878524ae8654", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\grdl-te", "gitRef": "main", "gitBranch": "main", "gitCommitSha": "108c9213fc191a7329cf07f0993e878524ae8654", "materializedAt": "2026-12-10T20:22:01.887036+00:00"}, "manifestSha256": "9c0f58cdc7eab86d3d41ddad2be39f60f7fd721494b403dca10f118133859a49", "manifestUri": "channels/stable/grdl-te.manifest.json", "entrypointCommand": "python -m pytest"}}, "createdAt": "2026-12-10T20:22:01.887062+00:00", "updatedAt": "2026-12-10T20:22:01.887067+00:00", "description": "Test & Evaluation benchmark and verification suite for GRDL components", "repositoryUrl": "c:\\dev\\grdl-te", "tags": ["geoint", "grdl", "grdl-te", "benchmarks", "evaluation"], "tracks": {"stable": "0.5.0", "branch:main": "0.5.0"}}, "old-rag": {"appId": "old-rag", "name": "OldRAG - Sovereign Local Outlook & Filesystem Hybrid RAG", "displayName": "OldRAG - Sovereign Local Outlook & Filesystem Hybrid RAG", "latestVersion": "0.1.0", "channel": "stable", "isDefault": false, "versions": {"0.1.0": {"version": "0.1.0", "channel": "stable", "releaseDate": "2026-12-10T20:22:00.524417+00:00", "releaseId": "0.1.0", "sourceFingerprint": "git:80a9a28002276027d88f4b2ce8a2806eac5774dd", "sourceType": "git", "gitUrl": "c:\\dev\\old_rag", "gitRef": "master", "gitBranch": "master", "gitCommitSha": "80a9a28002276027d88f4b2ce8a2806eac5774dd", "provenance": {"sourceType": "git", "gitUrl": "c:\\dev\\old_rag", "gitRef": "master", "gitBranch": "master", "gitCommitSha": "80a9a28002276027d88f4b2ce8a2806eac5774dd", "materializedAt": "2026-12-10T20:22:00.524406+00:00"}, "manifestSha256": "c94a691875ce91f759ae5747ce96b51abd8c653b1e2ec56c9e54c5a555a56486", "manifestUri": "channels/stable/old-rag.manifest.json", "entrypointCommand": "python -m old_rag.cli"}}, "createdAt": "2026-12-10T20:22:00.524431+00:00", "updatedAt": "2026-12-10T20:22:00.524434+00:00", "description": "Zero-admin sovereign local Outlook and filesystem hybrid RAG engine", "repositoryUrl": "c:\\dev\\old_rag", "tags": ["rag", "outlook", "lancedb", "mcp", "sovereign"], "tracks": {"stable": "0.1.0", "branch:master": "0.1.0"}}}};
     let activeTag = "all";
     function filterCards() {
       const q = (document.getElementById("search-input").value || "").toLowerCase();

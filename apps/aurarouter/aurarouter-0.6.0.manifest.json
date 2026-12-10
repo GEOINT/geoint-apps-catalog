@@ -1,0 +1,55 @@
+{
+  "appId": "aurarouter",
+  "name": "AuraRouter - Multi-Model MCP Routing Fabric",
+  "version": "0.6.0",
+  "services": [
+    {
+      "masId": "aurarouter-node",
+      "mode": "Distributed",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "AuraRouter Inference Node",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "arguments": "-m aurarouter.cli --config auraconfig.yaml",
+        "managedVenv": "auracore"
+      }
+    }
+  ],
+  "$schema": "https://auragrid.io/schemas/app.manifest.schema.json",
+  "description": "Multi-model MCP routing fabric for local and cloud LLMs with PySide6 desktop GUI and AuraGrid MAS host",
+  "websiteUrl": "https://auracoredynamics.com/aurarouter/",
+  "repositoryUrl": "https://github.com/AuraCoreDynamics/aurarouter.git",
+  "guiEntryPoints": [
+    {
+      "name": "gui",
+      "context": "Python",
+      "entryCommand": "-m aurarouter.gui.app",
+      "description": "Launch AuraRouter model orchestration GUI"
+    }
+  ],
+  "distribution": {
+    "channels": [
+      "stable"
+    ],
+    "createDesktopShortcut": true,
+    "createLaunchers": true,
+    "skills": [
+      "skills/aurarouter"
+    ],
+    "entrypointCommand": "-m aurarouter.gui.app",
+    "tags": [
+      "aurarouter",
+      "mcp",
+      "routing",
+      "llm",
+      "inference"
+    ],
+    "managedVenvName": "auracore",
+    "compatibleMvenvs": [
+      "auracore"
+    ],
+    "mvenvVersion": "1.0.0"
+  }
+}

@@ -3,6 +3,470 @@
   "description": "Unified zero-privilege AuraCore application catalog",
   "version": "1.0.0",
   "baseUrl": null,
-  "updatedAt": "2026-12-10T19:55:38.740419+00:00",
-  "apps": {}
+  "updatedAt": "2026-12-10T20:22:01.887058+00:00",
+  "apps": {
+    "auracode": {
+      "appId": "auracode",
+      "name": "AuraCode - Unified DevSecOps & BLACK Deterministic Engineering Plane",
+      "displayName": "AuraCode - Unified DevSecOps & BLACK Deterministic Engineering Plane",
+      "latestVersion": "1.1.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "1.1.0": {
+          "version": "1.1.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:55.203850+00:00",
+          "releaseId": "1.1.0",
+          "sourceFingerprint": "git:5ba881e3abf8548f27d852ae82351487cbd0d783",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\auracode",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "5ba881e3abf8548f27d852ae82351487cbd0d783",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\auracode",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "5ba881e3abf8548f27d852ae82351487cbd0d783",
+            "materializedAt": "2026-12-10T20:21:55.203832+00:00"
+          },
+          "manifestSha256": "b50353e42f81db29ef9c5da53a788155ff24659ff8032dcf4ff88fe25cd609c6",
+          "manifestUri": "channels/stable/auracode.manifest.json",
+          "entrypointCommand": "python -m black_framework.cli ui --port {port}",
+          "defaultPort": 8765,
+          "artifacts": [
+            "src/black_framework/schemas/*.json",
+            "src/black_framework/framework_registry.yaml",
+            "src/black_framework/packs/*.md"
+          ]
+        }
+      },
+      "createdAt": "2026-12-10T20:21:45.572126+00:00",
+      "updatedAt": "2026-12-10T20:21:55.203869+00:00",
+      "description": "Terminal-native, vendor-agnostic AI coding assistant powered by Federated Mixture-of-Experts",
+      "websiteUrl": "https://github.com/AuraCoreDynamics/auracode",
+      "repositoryUrl": "https://github.com/AuraCoreDynamics/auracode.git",
+      "tags": [
+        "auracode",
+        "black",
+        "deterministic",
+        "dag",
+        "architecture-graph",
+        "preflight",
+        "sbom",
+        "workbench",
+        "control-plane"
+      ],
+      "tracks": {
+        "stable": "1.1.0",
+        "branch:main": "1.1.0"
+      }
+    },
+    "aurarouter": {
+      "appId": "aurarouter",
+      "name": "AuraRouter - Multi-Model MCP Routing Fabric",
+      "displayName": "AuraRouter - Multi-Model MCP Routing Fabric",
+      "latestVersion": "0.6.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.6.0": {
+          "version": "0.6.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:56.415994+00:00",
+          "releaseId": "0.6.0",
+          "sourceFingerprint": "git:bbc2cd41499d4ef32036960e55c38983270a9d64",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\aurarouter",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "bbc2cd41499d4ef32036960e55c38983270a9d64",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\aurarouter",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "bbc2cd41499d4ef32036960e55c38983270a9d64",
+            "materializedAt": "2026-12-10T20:21:56.415981+00:00"
+          },
+          "manifestSha256": "90ae17922ce689d05293a8e0c7f258ceb3c7ed58a89a3e4b482c018c5987ac20",
+          "manifestUri": "channels/stable/aurarouter.manifest.json",
+          "entrypointCommand": "-m aurarouter.gui.app"
+        }
+      },
+      "createdAt": "2026-12-10T20:21:56.416012+00:00",
+      "updatedAt": "2026-12-10T20:21:56.416017+00:00",
+      "description": "Multi-model MCP routing fabric for local and cloud LLMs with PySide6 desktop GUI and AuraGrid MAS host",
+      "websiteUrl": "https://auracoredynamics.com/aurarouter/",
+      "repositoryUrl": "https://github.com/AuraCoreDynamics/aurarouter.git",
+      "tags": [
+        "aurarouter",
+        "mcp",
+        "routing",
+        "llm",
+        "inference"
+      ],
+      "tracks": {
+        "stable": "0.6.0",
+        "branch:main": "0.6.0"
+      }
+    },
+    "auraseed": {
+      "appId": "auraseed",
+      "name": "AuraSeed - Sovereign Runtime & MVenv Manager",
+      "displayName": "AuraSeed - Sovereign Runtime & MVenv Manager",
+      "latestVersion": "1.2.1",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "1.2.1": {
+          "version": "1.2.1",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:57.282192+00:00",
+          "releaseId": "1.2.1",
+          "sourceFingerprint": "git:fc130f2cbd4e069a6bac3f870349526721c26b84",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\auraseed",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "fc130f2cbd4e069a6bac3f870349526721c26b84",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\auraseed",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "fc130f2cbd4e069a6bac3f870349526721c26b84",
+            "materializedAt": "2026-12-10T20:21:57.282180+00:00"
+          },
+          "manifestSha256": "c615d1ec6cf27d0e4a82cf067f26fac832ad52a137ace6deb98dfd8c5a46fe7d",
+          "manifestUri": "channels/stable/auraseed.manifest.json",
+          "entrypointCommand": "-m auraseed gui",
+          "defaultPort": 7099,
+          "artifacts": [
+            "assets/*.ico",
+            "assets/*.png"
+          ]
+        }
+      },
+      "createdAt": "2026-12-10T20:21:57.282206+00:00",
+      "updatedAt": "2026-12-10T20:21:57.282212+00:00",
+      "description": "Zero-privilege Python runtime discovery, capability probing, sovereign virtual environment (mvenv) engine, and Start Menu / launcher lifecycle manager.",
+      "websiteUrl": "https://auracoredynamics.com/auraseed/",
+      "repositoryUrl": "https://github.com/AuraCoreDynamics/auraseed.git",
+      "tags": [
+        "auraseed",
+        "mvenv",
+        "runtime",
+        "sovereign"
+      ],
+      "tracks": {
+        "stable": "1.2.1",
+        "branch:main": "1.2.1"
+      }
+    },
+    "aurasprout": {
+      "appId": "aurasprout",
+      "name": "AuraSprout - Off-Grid Local App Hub & Packager",
+      "displayName": "AuraSprout - Off-Grid Local App Hub & Packager",
+      "latestVersion": "0.3.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.3.0": {
+          "version": "0.3.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:58.163634+00:00",
+          "releaseId": "0.3.0",
+          "sourceFingerprint": "git:7e137d4e25ba74abf2509aaf1204d11ee2ccf685",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\aurasprout",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "7e137d4e25ba74abf2509aaf1204d11ee2ccf685",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\aurasprout",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "7e137d4e25ba74abf2509aaf1204d11ee2ccf685",
+            "materializedAt": "2026-12-10T20:21:58.163622+00:00"
+          },
+          "manifestSha256": "a1ba78847dc0c12f880bb46d170dc6441bdfb1862eed52300cf00d904f1dcc16",
+          "manifestUri": "channels/stable/aurasprout.manifest.json",
+          "entrypointCommand": "-m aurasprout desktop",
+          "defaultPort": 8770,
+          "artifacts": [
+            "assets/*.ico",
+            "assets/*.png"
+          ]
+        }
+      },
+      "createdAt": "2026-12-10T20:21:58.163646+00:00",
+      "updatedAt": "2026-12-10T20:21:58.163650+00:00",
+      "description": "Zero-privilege .apkg packager, catalog/source distributor, user-space installer, and off-grid single-machine auragrid-api process & MAS runner.",
+      "websiteUrl": "https://auracoredynamics.com/aurasprout/",
+      "repositoryUrl": "https://github.com/AuraCoreDynamics/aurasprout.git",
+      "tags": [
+        "aurasprout",
+        "catalog",
+        "installer",
+        "cell",
+        "desktop"
+      ],
+      "tracks": {
+        "stable": "0.3.0",
+        "branch:main": "0.3.0"
+      }
+    },
+    "benchwarmer": {
+      "appId": "benchwarmer",
+      "name": "BenchWarmer - Offline LLM Benchmark Oracle",
+      "displayName": "BenchWarmer - Offline LLM Benchmark Oracle",
+      "latestVersion": "0.1.2",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.1.2": {
+          "version": "0.1.2",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:59.058589+00:00",
+          "releaseId": "0.1.2",
+          "sourceFingerprint": "git:d6ff8814e422539551e75a2d80d125a68ef00b3d",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\benchwarmer",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "d6ff8814e422539551e75a2d80d125a68ef00b3d",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\benchwarmer",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "d6ff8814e422539551e75a2d80d125a68ef00b3d",
+            "materializedAt": "2026-12-10T20:21:59.058577+00:00"
+          },
+          "manifestSha256": "d4143fa27fd4263e246c0cabdaf512627eb09d6ea32bba9929900d88872b46f5",
+          "manifestUri": "channels/stable/benchwarmer.manifest.json",
+          "entrypointCommand": "-m benchwarmer.cli gui"
+        }
+      },
+      "createdAt": "2026-12-10T20:21:59.058602+00:00",
+      "updatedAt": "2026-12-10T20:21:59.058606+00:00",
+      "description": "Offline Zero-Dependency LLM Benchmark Oracle & Pareto Routing GUI",
+      "websiteUrl": "https://auracoredynamics.com",
+      "repositoryUrl": "https://github.com/AuraCoreDynamics/BenchWarmer.git",
+      "tags": [
+        "benchwarmer",
+        "benchmarks",
+        "oracle",
+        "llm",
+        "routing"
+      ],
+      "tracks": {
+        "stable": "0.1.2",
+        "branch:main": "0.1.2"
+      }
+    },
+    "bijou": {
+      "appId": "bijou",
+      "name": "Bijou - Strategic Capability & Investment Orchestration Engine",
+      "displayName": "Bijou - Strategic Capability & Investment Orchestration Engine",
+      "latestVersion": "2.0.3",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "2.0.3": {
+          "version": "2.0.3",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:21:59.993704+00:00",
+          "releaseId": "2.0.3",
+          "sourceFingerprint": "git:9798df5afdbf6bf6053bc5dd3ee6a435feb61928",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\bijou",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "9798df5afdbf6bf6053bc5dd3ee6a435feb61928",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\bijou",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "9798df5afdbf6bf6053bc5dd3ee6a435feb61928",
+            "materializedAt": "2026-12-10T20:21:59.993693+00:00"
+          },
+          "manifestSha256": "ec9016c4cba5e73f0612e5a5a79fbf8d9c66d7e46dc15ac4e90bfd5519203784",
+          "manifestUri": "channels/stable/bijou.manifest.json",
+          "entrypointCommand": "bijou --mode desktop",
+          "defaultPort": 8000,
+          "artifacts": [
+            "datasets/*.json",
+            "datasets/*.yaml",
+            "datasets/*.jsonl"
+          ]
+        }
+      },
+      "createdAt": "2026-12-10T20:21:59.993717+00:00",
+      "updatedAt": "2026-12-10T20:21:59.993721+00:00",
+      "description": "Organizations, Interests DAG, Stateful Efforts & Bill of Efforts Portfolio Engine with Integrated Python SDK and Offline Web UI",
+      "websiteUrl": "https://auracoredynamics.com/aurasprout/catalog/",
+      "repositoryUrl": "https://github.com/smsiebe/bijou.git",
+      "tags": [
+        "portfolio",
+        "causal-graph",
+        "decision-support",
+        "analytics"
+      ],
+      "tracks": {
+        "stable": "2.0.3",
+        "branch:main": "2.0.3"
+      }
+    },
+    "grdk": {
+      "appId": "grdk",
+      "name": "GRDK - Geospatial & Remote Sensing Development Kit",
+      "displayName": "GRDK - Geospatial & Remote Sensing Development Kit",
+      "latestVersion": "0.2.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.2.0": {
+          "version": "0.2.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:22:01.206292+00:00",
+          "releaseId": "0.2.0",
+          "sourceFingerprint": "git:af1197de242df971e97bc9440396b18b0a893d65",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\grdk",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "af1197de242df971e97bc9440396b18b0a893d65",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\grdk",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "af1197de242df971e97bc9440396b18b0a893d65",
+            "materializedAt": "2026-12-10T20:22:01.206281+00:00"
+          },
+          "manifestSha256": "7540c62e7e00d375a820130eac36f8ca54155b6c5c98027e1e03bb69a34ec92c",
+          "manifestUri": "channels/stable/grdk.manifest.json",
+          "entrypointCommand": "python -m grdk._launcher"
+        }
+      },
+      "createdAt": "2026-12-10T20:22:01.206305+00:00",
+      "updatedAt": "2026-12-10T20:22:01.206309+00:00",
+      "description": "Visual workflow canvas and viewer for GRDL geospatial and remote sensing pipelines",
+      "repositoryUrl": "c:\\dev\\grdk",
+      "tags": [
+        "geoint",
+        "grdk",
+        "grdl",
+        "napari",
+        "orange3",
+        "canvas"
+      ],
+      "tracks": {
+        "stable": "0.2.0",
+        "branch:main": "0.2.0"
+      }
+    },
+    "grdl-te": {
+      "appId": "grdl-te",
+      "name": "GRDL-TE - Test & Evaluation Benchmark Suite",
+      "displayName": "GRDL-TE - Test & Evaluation Benchmark Suite",
+      "latestVersion": "0.5.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.5.0": {
+          "version": "0.5.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:22:01.887048+00:00",
+          "releaseId": "0.5.0",
+          "sourceFingerprint": "git:108c9213fc191a7329cf07f0993e878524ae8654",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\grdl-te",
+          "gitRef": "main",
+          "gitBranch": "main",
+          "gitCommitSha": "108c9213fc191a7329cf07f0993e878524ae8654",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\grdl-te",
+            "gitRef": "main",
+            "gitBranch": "main",
+            "gitCommitSha": "108c9213fc191a7329cf07f0993e878524ae8654",
+            "materializedAt": "2026-12-10T20:22:01.887036+00:00"
+          },
+          "manifestSha256": "9c0f58cdc7eab86d3d41ddad2be39f60f7fd721494b403dca10f118133859a49",
+          "manifestUri": "channels/stable/grdl-te.manifest.json",
+          "entrypointCommand": "python -m pytest"
+        }
+      },
+      "createdAt": "2026-12-10T20:22:01.887062+00:00",
+      "updatedAt": "2026-12-10T20:22:01.887067+00:00",
+      "description": "Test & Evaluation benchmark and verification suite for GRDL components",
+      "repositoryUrl": "c:\\dev\\grdl-te",
+      "tags": [
+        "geoint",
+        "grdl",
+        "grdl-te",
+        "benchmarks",
+        "evaluation"
+      ],
+      "tracks": {
+        "stable": "0.5.0",
+        "branch:main": "0.5.0"
+      }
+    },
+    "old-rag": {
+      "appId": "old-rag",
+      "name": "OldRAG - Sovereign Local Outlook & Filesystem Hybrid RAG",
+      "displayName": "OldRAG - Sovereign Local Outlook & Filesystem Hybrid RAG",
+      "latestVersion": "0.1.0",
+      "channel": "stable",
+      "isDefault": false,
+      "versions": {
+        "0.1.0": {
+          "version": "0.1.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-10T20:22:00.524417+00:00",
+          "releaseId": "0.1.0",
+          "sourceFingerprint": "git:80a9a28002276027d88f4b2ce8a2806eac5774dd",
+          "sourceType": "git",
+          "gitUrl": "c:\\dev\\old_rag",
+          "gitRef": "master",
+          "gitBranch": "master",
+          "gitCommitSha": "80a9a28002276027d88f4b2ce8a2806eac5774dd",
+          "provenance": {
+            "sourceType": "git",
+            "gitUrl": "c:\\dev\\old_rag",
+            "gitRef": "master",
+            "gitBranch": "master",
+            "gitCommitSha": "80a9a28002276027d88f4b2ce8a2806eac5774dd",
+            "materializedAt": "2026-12-10T20:22:00.524406+00:00"
+          },
+          "manifestSha256": "c94a691875ce91f759ae5747ce96b51abd8c653b1e2ec56c9e54c5a555a56486",
+          "manifestUri": "channels/stable/old-rag.manifest.json",
+          "entrypointCommand": "python -m old_rag.cli"
+        }
+      },
+      "createdAt": "2026-12-10T20:22:00.524431+00:00",
+      "updatedAt": "2026-12-10T20:22:00.524434+00:00",
+      "description": "Zero-admin sovereign local Outlook and filesystem hybrid RAG engine",
+      "repositoryUrl": "c:\\dev\\old_rag",
+      "tags": [
+        "rag",
+        "outlook",
+        "lancedb",
+        "mcp",
+        "sovereign"
+      ],
+      "tracks": {
+        "stable": "0.1.0",
+        "branch:master": "0.1.0"
+      }
+    }
+  }
 }

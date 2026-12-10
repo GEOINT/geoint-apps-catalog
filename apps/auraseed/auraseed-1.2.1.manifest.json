@@ -1,0 +1,60 @@
+{
+  "appId": "auraseed",
+  "name": "AuraSeed - Sovereign Runtime & MVenv Manager",
+  "version": "1.2.1",
+  "services": [
+    {
+      "masId": "auraseed-api",
+      "mode": "LocalOnly",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "AuraSeed Runtime & MVenv API",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "arguments": "-m auraseed serve --port 7099",
+        "managedVenv": "auracore"
+      }
+    }
+  ],
+  "$schema": "https://auragrid.io/schemas/app.manifest.schema.json",
+  "description": "Zero-privilege Python runtime discovery, capability probing, sovereign virtual environment (mvenv) engine, and Start Menu / launcher lifecycle manager.",
+  "websiteUrl": "https://auracoredynamics.com/auraseed/",
+  "repositoryUrl": "https://github.com/AuraCoreDynamics/auraseed.git",
+  "guiEntryPoints": [
+    {
+      "name": "mvenv-manager",
+      "context": "Python",
+      "entryCommand": "-m auraseed gui",
+      "description": "Launch AuraSeed Sovereign Runtime & MVenv Manager desktop UI",
+      "iconPath": "assets/auraseed.ico"
+    }
+  ],
+  "distribution": {
+    "channels": [
+      "stable"
+    ],
+    "createDesktopShortcut": false,
+    "createLaunchers": true,
+    "artifacts": [
+      "assets/*.ico",
+      "assets/*.png"
+    ],
+    "skills": [
+      "skills/auraseed-mvenv"
+    ],
+    "entrypointCommand": "-m auraseed gui",
+    "defaultPort": 7099,
+    "tags": [
+      "auraseed",
+      "mvenv",
+      "runtime",
+      "sovereign"
+    ],
+    "managedVenvName": "auracore",
+    "compatibleMvenvs": [
+      "auracore"
+    ],
+    "mvenvVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "appId": "benchwarmer",
+  "name": "BenchWarmer - Offline LLM Benchmark Oracle",
+  "version": "0.1.2",
+  "services": [
+    {
+      "masId": "benchwarmer-oracle",
+      "mode": "LocalOnly",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "BenchWarmer Oracle Service",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "arguments": "-m benchwarmer.cli gui"
+      }
+    }
+  ],
+  "$schema": "https://auragrid.io/schemas/app.manifest.schema.json",
+  "description": "Offline Zero-Dependency LLM Benchmark Oracle & Pareto Routing GUI",
+  "websiteUrl": "https://auracoredynamics.com",
+  "repositoryUrl": "https://github.com/AuraCoreDynamics/BenchWarmer.git",
+  "guiEntryPoints": [
+    {
+      "name": "gui",
+      "context": "Python",
+      "entryCommand": "-m benchwarmer.cli gui",
+      "description": "Launch interactive BenchWarmer GUI"
+    }
+  ],
+  "distribution": {
+    "channels": [
+      "stable"
+    ],
+    "createDesktopShortcut": true,
+    "createLaunchers": true,
+    "hooks": {
+      "post_install": "hooks/post_install.py"
+    },
+    "entrypointCommand": "-m benchwarmer.cli gui",
+    "tags": [
+      "benchwarmer",
+      "benchmarks",
+      "oracle",
+      "llm",
+      "routing"
+    ]
+  }
+}

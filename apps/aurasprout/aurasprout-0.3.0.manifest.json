@@ -1,0 +1,97 @@
+{
+  "appId": "aurasprout",
+  "name": "AuraSprout - Off-Grid Local App Hub & Packager",
+  "version": "0.3.0",
+  "services": [
+    {
+      "masId": "aurasprout-ui",
+      "mode": "LocalOnly",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "AuraSprout Management Web UI",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "arguments": "-m aurasprout ui --port 8770",
+        "managedVenv": "auracore"
+      }
+    },
+    {
+      "masId": "aurasprout-tray",
+      "mode": "LocalOnly",
+      "runtime": "Python",
+      "restartPolicy": "OnFailure",
+      "maxRestartAttempts": 3,
+      "displayName": "AuraSprout Tray & Catalog Sync Agent",
+      "pythonConfig": {
+        "pythonExecutable": "python",
+        "arguments": "-m aurasprout tray",
+        "managedVenv": "auracore"
+      }
+    }
+  ],
+  "$schema": "https://auragrid.io/schemas/app.manifest.schema.json",
+  "description": "Zero-privilege .apkg packager, catalog/source distributor, user-space installer, and off-grid single-machine auragrid-api process & MAS runner.",
+  "websiteUrl": "https://auracoredynamics.com/aurasprout/",
+  "repositoryUrl": "https://github.com/AuraCoreDynamics/aurasprout.git",
+  "guiEntryPoints": [
+    {
+      "name": "desktop-hub",
+      "context": "Python",
+      "entryCommand": "-m aurasprout desktop",
+      "description": "Launch AuraSprout Desktop Hub (pywebview with browser fallback)",
+      "iconPath": "assets/aurasprout.ico"
+    },
+    {
+      "name": "desktop-tk",
+      "context": "Python",
+      "entryCommand": "-m aurasprout tk",
+      "description": "Launch Legacy AuraSprout Tkinter Desktop Hub",
+      "iconPath": "assets/aurasprout.ico"
+    },
+    {
+      "name": "web-ui",
+      "context": "Python",
+      "entryCommand": "-m aurasprout ui --port {port}",
+      "description": "Launch AuraSprout Management Web UI server",
+      "iconPath": "assets/aurasprout.ico"
+    }
+  ],
+  "distribution": {
+    "channels": [
+      "stable"
+    ],
+    "createDesktopShortcut": true,
+    "createLaunchers": true,
+    "artifacts": [
+      "assets/*.ico",
+      "assets/*.png"
+    ],
+    "skills": [
+      "skills/aurasprout",
+      "skills/aurasprout-catalog",
+      "skills/aurasprout-deploy-app",
+      "skills/aurasprout-demo-sandbox"
+    ],
+    "entrypointCommand": "-m aurasprout desktop",
+    "defaultPort": 8770,
+    "tags": [
+      "aurasprout",
+      "catalog",
+      "installer",
+      "cell",
+      "desktop"
+    ],
+    "artifactTargets": [
+      "apkg",
+      "zip",
+      "exe",
+      "msi"
+    ],
+    "managedVenvName": "auracore",
+    "compatibleMvenvs": [
+      "auracore"
+    ],
+    "mvenvVersion": "1.0.0"
+  }
+}
